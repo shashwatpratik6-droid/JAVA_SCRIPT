@@ -10,3 +10,17 @@ console.log(students)
 
 
 // here these types of objects in which there is properties as well as methods(functions)
+
+const employee = {
+    calTax(){
+        console.log("The tax is 20%")
+    }
+}
+
+const shashwat = {
+    salary:50000,
+    calTax(){
+        console.log("The tax is 30%")
+    }
+}
+shashwat__proto__ = employee
