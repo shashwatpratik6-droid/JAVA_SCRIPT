@@ -9,5 +9,9 @@ function getData(data,getDatas){
 }
 
 getData(1,() => {
-    getData(2)
+    getData(2,()=>{
+        getData(3,()=>{
+            getData(4)
+        })
+    })
 })
