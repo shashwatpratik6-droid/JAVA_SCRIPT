@@ -1,5 +1,27 @@
-let promise = new Promise((resolve,reject) =>{
-    console.log("I am a promise")
-    reject("Got an error")
-    resolve(123) 
-})
+// let promise = new Promise((resolve,reject) =>{
+//     console.log("I am a promise")
+//     reject("Got an error")
+//     resolve(123) 
+// })
+
+function getData(data,getDatas){
+    return new Promise((resolve,reject)=>
+    setTimeout(()=>{
+        resolve("Success")
+        console.log("Data",data);
+        if(getDatas){
+            getDatas()
+        }
+    },5000)  )  
+}
+// // This pyramid structure or the nested callbacks is known as callback hell
+// getData(1,() => {
+//     console.log("Getting data2...")
+//     getData(2,()=>{
+//         console.log("Getting data3...")
+//         getData(3,()=>{
+//             console.log("Getting data4...")
+//             getData(4)
+//         })
+//     })
+// })
