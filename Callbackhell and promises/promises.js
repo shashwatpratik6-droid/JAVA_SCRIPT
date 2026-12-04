@@ -1,11 +1,29 @@
-let promise = new Promise((resolve,reject) =>{
-    console.log("I am a promise")
-    reject("Got an error")
-    resolve(123) 
+// let promise = new Promise((resolve,reject) =>{
+//     console.log("I am a promise")
+//     reject("Got an error")
+//     resolve(123) 
+// }
+
+function asynFunc(){
+    return new promise((resolve,reject)=>{
+        setTimeout(() => {
+            console.log("Some Data 1");
+            resolve("Success")
+        },5000)
+    })
+}
+
+console.log("function data 1")
+let p1 = asyncFunc();
+p1.then((result)=>{
+    console.log(result)
 })
 
-
-
+console.log("function data 2")
+let p2 = asyncFunc();
+p2.catch((error)=>{
+    console.log(error)
+})
 
 
 
