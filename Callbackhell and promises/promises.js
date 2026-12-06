@@ -5,7 +5,7 @@
 // }
 
 function asynFunc(){
-    return new promise((resolve,reject)=>{
+    return new Promise((resolve,reject)=>{
         setTimeout(() => {
             console.log("Some Data 1");
             resolve("Success")
@@ -13,7 +13,7 @@ function asynFunc(){
     })
 }
 function asynFunc2(){
-    return new promise((resolve,reject)=>{
+    return new Promise((resolve,reject)=>{
         setTimeout(() => {
             console.log("Some Data 2");
             resolve("Success")
@@ -28,7 +28,7 @@ p1.then((result)=>{
 })
 
 console.log("function data 2")
-let p2 = asynFunc();
+let p2 = asynFunc2();
 p2.catch((error)=>{
     console.log(error)
 })
