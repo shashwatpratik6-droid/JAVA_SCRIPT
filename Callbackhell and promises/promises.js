@@ -79,7 +79,7 @@
 
 
 function getData(dataId){
-    return new Promise((reject,resolve)=>{
+    return new Promise((resolve,reject)=>{
         setTimeout(()=>{
             console.log("Data:",dataId)
             resolve("Success")
@@ -87,9 +87,8 @@ function getData(dataId){
     })
 }
 
-async function getAllData(){
+(async function getAllData(){
     await getData("Data 1")
     await getData("Data 2")
-}
+})()
 
-getAllData()
