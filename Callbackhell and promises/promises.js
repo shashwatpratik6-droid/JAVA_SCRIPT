@@ -78,17 +78,17 @@
 // getWeatherData();
 
 
-function getData(dataId){
+(function getData(dataId){
     return new Promise((resolve,reject)=>{
         setTimeout(()=>{
             console.log("Data:",dataId)
             resolve("Success")
         },4000)
     })
-}
-
-(async function getAllData(){
-    await getData("Data 1")
-    await getData("Data 2")
 })()
+
+// (async function getAllData(){
+//     await getData("Data 1")
+//     await getData("Data 2")
+// })()
 
