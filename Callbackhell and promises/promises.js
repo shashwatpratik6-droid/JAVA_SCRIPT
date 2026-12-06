@@ -61,18 +61,35 @@
 
 
 
-function api(){
-    return new Promise((resolve,reject)=>{
-       setTimeout(()=>{
-        console.log("Weather Data")
-        resolve(200)
-       },2000)
+// function api(){
+//     return new Promise((resolve,reject)=>{
+//        setTimeout(()=>{
+//         console.log("Weather Data")
+//         resolve(200)
+//        },2000)
+//     })
+// }
+
+// async function getWeatherData(){
+//     await api();
+//     await api();
+//     await api();
+// }
+// getWeatherData();
+
+
+function getData(dataId){
+    return new Promise((reject,resolve)=>{
+        setTimeout(()=>{
+            console.log("Data:",dataId)
+            resolve("Success")
+        },4000)
     })
 }
 
-async function getWeatherData(){
-    await api();
-    await api();
-    await api();
+async function getAllData(){
+    await getData("Data 1")
+    await getData("Data 2")
 }
-getWeatherData();
+
+getAllData()
