@@ -4,34 +4,34 @@
 //     resolve(123) 
 // }
 
-function asynFunc(){
-    return new Promise((resolve,reject)=>{
-        setTimeout(() => {
-            console.log("Some Data 1");
-            resolve("Success")
-        },5000)
-    })
-}
-function asynFunc2(){
-    return new Promise((resolve,reject)=>{
-        setTimeout(() => {
-            console.log("Some Data 2");
-            resolve("Success")
-        },5000)
-    })
-}
+// function asynFunc(){
+//     return new Promise((resolve,reject)=>{
+//         setTimeout(() => {
+//             console.log("Some Data 1");
+//             resolve("Success")
+//         },5000)
+//     })
+// }
+// function asynFunc2(){
+//     return new Promise((resolve,reject)=>{
+//         setTimeout(() => {
+//             console.log("Some Data 2");
+//             resolve("Success")
+//         },5000)
+//     })
+// }
 
-console.log("function data 1")
-let p1 = asynFunc();
-p1.then((result)=>{
-    console.log(result)
-})
+// console.log("function data 1")
+// let p1 = asynFunc();
+// p1.then((result)=>{
+//     console.log(result)
+// })
 
-console.log("function data 2")
-let p2 = asynFunc2();
-p2.catch((error)=>{
-    console.log(error)
-})
+// console.log("function data 2")
+// let p2 = asynFunc2();
+// p2.catch((error)=>{
+//     console.log(error)
+// })
 
 
 
@@ -57,3 +57,22 @@ p2.catch((error)=>{
 //         })
 //     })
 // })
+
+
+
+
+function api(){
+    return new Promise((resolve,reject)=>{
+       setTimeout(()=>{
+        console.log("Weather Data")
+        resolve(200)
+       },2000)
+    })
+}
+
+async function getWeatherData(){
+    await api();
+    await api();
+    await api();
+}
+getWeatherData();
